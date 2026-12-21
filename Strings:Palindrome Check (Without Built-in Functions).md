@@ -13,8 +13,6 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 ~~~
-# Program to check whether the string "google" is a palindrome
-
 s = "google"
 
 rev = s[::-1]
